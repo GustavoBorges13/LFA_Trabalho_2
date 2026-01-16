@@ -1,0 +1,7 @@
+aca
+bcb
+abcba
+bacab
+abca
+c
+abacaba

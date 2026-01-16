@@ -1,0 +1,6 @@
+String [ab] -> ACEITA (*)
+String [aabb] -> ACEITA (*)
+String [aaabbb] -> ACEITA (*)
+String [aab] -> NÃO-ACEITA
+String [b] -> NÃO-ACEITA
+String [&] -> NÃO-ACEITA

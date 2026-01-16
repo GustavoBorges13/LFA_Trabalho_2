@@ -1,0 +1,6 @@
+String [ab] -> ACEITA (*)
+String [bc] -> ACEITA (*)
+String [aabbc] -> ACEITA (*)
+String [abbcc] -> ACEITA (*)
+String [abc] -> ACEITA (*)
+String [aabbcc] -> ACEITA (*)

@@ -1,0 +1,27 @@
+#EXEMPLO 3 NPDA (Nao-Determinístico) - pilha vazia
+aceitacao pilha_vazia
+inicial q0
+pilha_ini Z
+# Não definimos estados finais
+
+# Empilhar (Consome entrada)
+transicao q0 a Z q0 AZ
+transicao q0 b Z q0 BZ
+transicao q0 a A q0 AA
+transicao q0 b A q0 BA
+transicao q0 a B q0 AB
+transicao q0 b B q0 BB
+
+# O "Pulo Mágico" (Não Determinismo)
+# A qualquer momento, sem ler nada (&), ele chuta que chegou no meio
+# e vai para q1. A pilha não muda nessa transição.
+transicao q0 & A q1 A
+transicao q0 & B q1 B
+transicao q0 & Z q1 Z  (caso especial string vazia)
+
+# Desempilhar (Se bater o char da entrada com o da pilha)
+transicao q1 a A q1 &
+transicao q1 b B q1 &
+
+# Finalizar (Limpar Z)
+transicao q1 & Z q1 &

@@ -1,0 +1,14 @@
+#EXEMPLO SLIDE PDA deterministico - estado final
+aceitacao estado_final
+inicial q0
+pilha_ini Z
+finais q2
+
+transicao q0 0 Z q0 XZ
+transicao q0 0 X q0 XX
+
+transicao q0 1 X q1 &
+
+transicao q1 1 X q1 &
+
+transicao q1 & Z q2 Z

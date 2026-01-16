@@ -1,0 +1,19 @@
+#EXEMPLO 1 DPDA (Determinístico) - Pilha Vazia
+aceitacao pilha_vazia
+inicial q0
+pilha_ini Z
+# Não definimos estados finais aqui
+
+# FASE 1: Empilhar 'a'
+transicao q0 a Z q0 AZ
+transicao q0 a A q0 AA
+
+# FASE 2: Transição Determinística ao ler o primeiro 'b'
+# Muda para q1 e desempilha um A
+transicao q0 b A q1 &
+
+# FASE 3: Continuar desempilhando em q1
+transicao q1 b A q1 &
+
+# FIM: Se acabou a entrada (&) e tem Z, remove Z
+transicao q1 & Z q1 &

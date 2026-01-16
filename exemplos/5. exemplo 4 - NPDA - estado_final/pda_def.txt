@@ -1,0 +1,33 @@
+#EXEMPLO 4 NPDA (Nao-Determinístico) - estado final
+aceitacao estado_final
+inicial q0
+finais q_fim
+pilha_ini Z
+
+# Decisão Inicial (Não Determinismo puro)
+# q1: vai testar se A = B
+# q2: vai testar se B = C
+transicao q0 & Z q1 Z
+transicao q0 & Z q2 Z
+
+# --- CAMINHO q1 (A = B) ---
+transicao q1 a Z q1 AZ
+transicao q1 a A q1 AA
+transicao q1 b A q1 &
+# Se vier 'c', apenas consome em outro estado auxiliar q3
+transicao q1 c Z q3 Z
+transicao q3 c Z q3 Z
+# Fim caminho 1
+transicao q1 & Z q_fim Z
+transicao q3 & Z q_fim Z
+
+# --- CAMINHO q2 (B = C) ---
+# Se vier 'a', ignora (continua em q2)
+transicao q2 a Z q2 Z
+# Se vier 'b', empilha B (note que precisamos empilhar sobre Z ou sobre B anterior)
+transicao q2 b Z q2 BZ
+transicao q2 b B q2 BB
+# Se vier 'c', desempilha B
+transicao q2 c B q2 &
+# Fim caminho 2
+transicao q2 & Z q_fim Z

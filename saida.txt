@@ -1,0 +1,12 @@
+String [0] -> NÃO-ACEITA
+String [1] -> NÃO-ACEITA
+String [00] -> NÃO-ACEITA
+String [11] -> NÃO-ACEITA
+String [01] -> ACEITA (*)
+String [10] -> NÃO-ACEITA
+String [0011] -> ACEITA (*)
+String [000111] -> ACEITA (*)
+String [01010] -> NÃO-ACEITA
+String [111000] -> NÃO-ACEITA
+String [000] -> NÃO-ACEITA
+String [111] -> NÃO-ACEITA

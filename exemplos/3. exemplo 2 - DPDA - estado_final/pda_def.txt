@@ -1,0 +1,25 @@
+#EXEMPLO 2 DPDA (Determinístico) - Estado final
+aceitacao estado_final
+inicial q0
+finais q_aceita
+pilha_ini Z
+
+# FASE 1: Empilhar tudo antes do 'c'
+transicao q0 a Z q0 AZ
+transicao q0 b Z q0 BZ
+transicao q0 a A q0 AA
+transicao q0 b A q0 BA
+transicao q0 a B q0 AB
+transicao q0 b B q0 BB
+
+# FASE 2: Ler o centro 'c' (Muda de estado, não mexe na pilha)
+transicao q0 c A q1 A
+transicao q0 c B q1 B
+transicao q0 c Z q1 Z
+
+# FASE 3: Validar reverso (Desempilha se bater)
+transicao q1 a A q1 &
+transicao q1 b B q1 &
+
+# FIM: Se acabou entrada e chegou no Z, vai para estado final
+transicao q1 & Z q_aceita Z

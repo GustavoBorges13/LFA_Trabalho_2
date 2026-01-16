@@ -1,0 +1,7 @@
+String [aca] -> ACEITA (*)
+String [bcb] -> ACEITA (*)
+String [abcba] -> ACEITA (*)
+String [bacab] -> ACEITA (*)
+String [abca] -> NÃO-ACEITA
+String [c] -> ACEITA (*)
+String [abacaba] -> ACEITA (*)
